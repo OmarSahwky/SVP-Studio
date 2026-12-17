@@ -1,0 +1,17 @@
+.env*
+.dev.vars*
+*.pem
+*.key
+*.sqlite*
+*.db*
+*.zip
+*.log
+*.tar.gz
+.wrangler/
+node_modules/
+dist/
+data/
+uploads/
+worker/assets.generated.js
+.DS_Store
+Thumbs.db

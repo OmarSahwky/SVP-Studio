@@ -1,0 +1,784 @@
+{
+  "ar": {
+    "navAbout": "من نحن",
+    "navServices": "الخدمات",
+    "navWork": "الأعمال",
+    "navPackages": "الباقات",
+    "navCta": "تواصل معنا",
+    "eyebrow": "إنتاج بصري وتصوير سينمائي",
+    "h1a": "نحوّل الأفكار ",
+    "h1b": "إلى قصص بصرية",
+    "heroBtn1": "شاهد أعمالنا",
+    "heroBtn2": "تواصل معنا",
+    "tagA": "تجاري · علامات · أزياء",
+    "tagB": "دبي، الإمارات",
+    "aboutLabel": "من نحن",
+    "aboutTitle": "قصص بصرية ترتقي بالعلامات التجارية",
+    "aboutText": "SVP Studio استوديو إنتاج بصري يقدّم التصوير الاحترافي والأفلام والمحتوى الإبداعي. نحوّل الأفكار إلى قصص بصرية قوية تلفت الانتباه وترتقي بالعلامات التجارية.",
+    "whyLabel": "لماذا نحن",
+    "servicesLabel": "الخدمات",
+    "servicesTitle": "خدماتنا",
+    "servicesSub": "طيف كامل من الإنتاج البصري، مصمم ليحوّل رؤيتك إلى واقع.",
+    "workLabel": "الأعمال",
+    "workTitle": "أعمال مختارة",
+    "catAll": "الكل",
+    "catCafe": "كافيهات ومطاعم",
+    "catFashion": "أزياء",
+    "catExpo": "معارض وفعاليات",
+    "videosLabel": "فيديو",
+    "photosLabel": "صور",
+    "cap": {
+      "c1": "تحضير قهوة مقطّرة",
+      "c2": "حبوب القهوة قبل الطحن",
+      "b1": "جلسة أزياء",
+      "b2": "تحرير أزياء",
+      "f2": "بورتريه أزياء",
+      "e1": "تغطية معرض فني",
+      "e2": "ممر المعرض",
+      "e3": "تغطية معرض فني",
+      "e4": "ركن معرض",
+      "e5": "بورتريهات في المعرض",
+      "vid1": "فيلم أزياء قصير",
+      "vid2": "فيلم أزياء قصير"
+    },
+    "approachLabel": "طريقة العمل",
+    "approachTitle": "من الفكرة إلى التقرير الشهري",
+    "packagesLabel": "الباقات",
+    "packagesTitle": "باقات واضحة وبسعر معروف",
+    "tabMonthly": "شهرية",
+    "tabAnnual": "سنوية للمطاعم والكافيهات",
+    "introMonthly": "إدارة السوشيال ميديا وإنتاج المحتوى للسوق الإماراتي والخليجي. الأسعار بالدرهم الإماراتي.",
+    "introAnnual": "شراكة 12 شهرًا للمطاعم والكافيهات مع خصم 10% على السعر الشهري.",
+    "noteMonthly": "تُدفع الباقات شهريًا. يُنصح بالتزام لا يقل عن 3 أشهر. ميزانية الإعلانات والموديلز والمؤثرين والمواقع والإكسسوارات غير مشمولة. كل تصميم أو فيديو يشمل جولتي تعديل. المحتوى يخضع لموافقة العميل قبل النشر. الفيديو الخام غير مشمول إلا باتفاق منفصل. تضاف الضريبة عند الاقتضاء.",
+    "noteAnnual": "مدة العقد 12 شهرًا متتاليًا، والفواتير تُدفع شهريًا مقدمًا. الباقة تغطي فرعًا واحدًا فقط. الإعلانات والمؤثرون والموديلز والمواقع والإكسسوارات غير مشمولة. الفروع الإضافية أو التسليمات الإضافية تُسعَّر بشكل منفصل. كل تسليم يشمل جولتي تعديل. المحتوى غير المستخدم لا يُرحَّل للشهر التالي. تضاف الضريبة عند الاقتضاء.",
+    "extrasLabel": "خدمات إضافية",
+    "extrasTitle": "أضيفي حسب حاجتك",
+    "contactTitle": "خلينا نصنع شيئًا يستحق المشاهدة.",
+    "phoneLabel": "الهاتف",
+    "emailLabel": "البريد الإلكتروني",
+    "footer": "إنتاج بصري · الإمارات",
+    "cta": "اطلب الباقة",
+    "unit": "درهم / شهريًا",
+    "fromMonthly": "باقة شهرية",
+    "fromAnnual": "السعر الشهري بعد الخصم · 12 شهرًا",
+    "why": [
+      {
+        "title": "رؤية إبداعية",
+        "text": "سرد فريد وأسلوب بصري مميز."
+      },
+      {
+        "title": "جودة احترافية",
+        "text": "مظهر سينمائي وتفاصيل بمستوى الصناعة."
+      },
+      {
+        "title": "التركيز على العميل",
+        "text": "حلول مفصّلة على قدر أهداف علامتك."
+      },
+      {
+        "title": "إنتاج متكامل",
+        "text": "من الفكرة حتى التسليم النهائي."
+      }
+    ],
+    "services": [
+      {
+        "name": "التصوير التجاري",
+        "desc": "منتجات وعلامات وأماكن بعين سينمائية."
+      },
+      {
+        "name": "تصوير الفيديو التجاري",
+        "desc": "إعلانات وأفلام للعلامات، ومنها المطاعم والكافيهات."
+      },
+      {
+        "name": "محتوى السوشيال ميديا",
+        "desc": "محتوى قصير يوقف التمرير لحساباتك."
+      },
+      {
+        "name": "الفعاليات والأعراس",
+        "desc": "تغطية تحفظ اللحظة كما عشتها."
+      },
+      {
+        "name": "الأزياء والتحرير",
+        "desc": "جلسات وعروض بروح تحريرية."
+      },
+      {
+        "name": "الأفلام القصيرة والإنتاج",
+        "desc": "من الفكرة إلى المونتاج النهائي."
+      }
+    ],
+    "steps": [
+      {
+        "n": "01",
+        "label": "الموجز",
+        "text": "نفهم نشاطك وجمهورك وأهدافك ومنافسيك."
+      },
+      {
+        "n": "02",
+        "label": "الاستراتيجية الشهرية",
+        "text": "نخطط أفكار المحتوى وأشكاله والاتجاه الإبداعي."
+      },
+      {
+        "n": "03",
+        "label": "إنتاج المحتوى",
+        "text": "نحدد موعد التصوير وننتج الصور والفيديو المتفق عليهما."
+      },
+      {
+        "n": "04",
+        "label": "المونتاج والموافقة",
+        "text": "نمنتج ونصمم ونرسل المحتوى لموافقتك."
+      },
+      {
+        "n": "05",
+        "label": "النشر",
+        "text": "ننشر المحتوى المجدول ونتابع التفاعل."
+      },
+      {
+        "n": "06",
+        "label": "التقرير الشهري",
+        "text": "نراجع الأداء ونجهز اتجاه الشهر القادم."
+      }
+    ],
+    "extras": [
+      {
+        "name": "ريل إضافي",
+        "price": "450 درهم"
+      },
+      {
+        "name": "تصميم جرافيك إضافي",
+        "price": "200 درهم"
+      },
+      {
+        "name": "جلسة تصوير إضافية (حتى 3 ساعات)",
+        "price": "1,200 درهم"
+      },
+      {
+        "name": "جلسة تصوير منتجات",
+        "price": "من 800 درهم"
+      },
+      {
+        "name": "فكرة إعلانية إبداعية",
+        "price": "من 1,000 درهم"
+      },
+      {
+        "name": "إدارة الإعلانات المدفوعة",
+        "price": "من 1,000 درهم"
+      },
+      {
+        "name": "ساعات تصوير إضافية",
+        "price": "300 درهم / ساعة"
+      }
+    ],
+    "monthly": [
+      {
+        "name": "الباقة الأساسية",
+        "price": "4,000",
+        "tag": "للشركات الناشئة والأعمال الصغيرة التي تبني حضورها الاحترافي على الإنترنت.",
+        "groups": [
+          [
+            "إنتاج المحتوى",
+            [
+              "3 ريلز شهريًا (تصوير ومونتاج احترافي)",
+              "3 تصاميم جرافيك شهريًا",
+              "12 فريم ستوري شهريًا",
+              "جلسة تصوير واحدة شهريًا (حتى ساعتين)"
+            ]
+          ],
+          [
+            "إدارة المحتوى",
+            [
+              "تقويم محتوى وأفكار شهرية",
+              "كتابة الكابشن وبحث الهاشتاجات",
+              "النشر والجدولة",
+              "متابعة أساسية للصفحة"
+            ]
+          ],
+          [
+            "التقارير",
+            [
+              "تقرير أداء شهري"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "باقة النمو",
+        "price": "6,000",
+        "tag": "للأعمال التي تريد زيادة التفاعل والظهور والوصول للعملاء.",
+        "groups": [
+          [
+            "إنتاج المحتوى",
+            [
+              "5 ريلز شهريًا (تصوير ومونتاج احترافي)",
+              "5 تصاميم جرافيك شهريًا",
+              "20 فريم ستوري شهريًا",
+              "جلسة تصوير احترافية شهريًا (حتى 4 ساعات)"
+            ]
+          ],
+          [
+            "الإبداع والاستراتيجية",
+            [
+              "استراتيجية محتوى واتجاه إبداعي شهري",
+              "أفكار المحتوى وتخطيط الحملات",
+              "تحليل المنافسين",
+              "كتابة الكابشن وبحث الهاشتاجات"
+            ]
+          ],
+          [
+            "السوشيال ميديا والتقارير",
+            [
+              "إدارة النشر والجدولة",
+              "متابعة التعليقات والرسائل",
+              "متابعة الصفحة والتفاعل",
+              "تحليل أداء شهري واجتماع استراتيجي واحد"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "الباقة المميزة",
+        "price": "8,000",
+        "tag": "للأعمال الراسخة التي تريد تقوية هويتها ومكانتها في السوق.",
+        "groups": [
+          [
+            "إنتاج محتوى احترافي",
+            [
+              "7 ريلز شهريًا (تصوير احترافي ومونتاج متقدم)",
+              "7 تصاميم جرافيك مميزة شهريًا",
+              "30 فريم ستوري شهريًا",
+              "جلستا تصوير احترافيتان شهريًا (حتى 3 ساعات لكل جلسة)"
+            ]
+          ],
+          [
+            "التوجيه الإبداعي والتسويق",
+            [
+              "استراتيجية تسويق شهرية متقدمة",
+              "توجيه إبداعي وتخطيط بصري",
+              "مفاهيم حملات شهرية",
+              "تحليل المنافسين والسوق",
+              "استراتيجية محتوى لزيادة الوعي بالعلامة وتحسين المحتوى"
+            ]
+          ],
+          [
+            "إدارة السوشيال ميديا",
+            [
+              "إدارة كاملة للنشر والجدولة",
+              "متابعة التعليقات والرسائل",
+              "إدارة المجتمع ومتابعة نمو الصفحة"
+            ]
+          ],
+          [
+            "التقارير والاستشارة",
+            [
+              "تقرير أداء شهري مفصّل",
+              "اجتماع استراتيجي شهري واحد"
+            ]
+          ]
+        ]
+      }
+    ],
+    "annual": [
+      {
+        "name": "الباقة الأساسية",
+        "price": "3,600",
+        "tag": "للكافيهات والمطاعم التي تحتاج محتوى احترافيًا ثابتًا على السوشيال ميديا.",
+        "groups": [
+          [
+            "إنتاج المحتوى",
+            [
+              "3 ريلز شهريًا (تصوير ومونتاج احترافي)",
+              "3 صور طعام أو بوستات جرافيك شهريًا",
+              "12 فريم ستوري شهريًا",
+              "جلسة تصوير واحدة في الموقع شهريًا (حتى ساعتين)"
+            ]
+          ],
+          [
+            "إدارة المحتوى",
+            [
+              "تقويم محتوى وأفكار شهرية",
+              "كتابة الكابشن وبحث الهاشتاجات",
+              "النشر والجدولة",
+              "متابعة أساسية للصفحة"
+            ]
+          ],
+          [
+            "التقارير",
+            [
+              "تقرير أداء شهري واحد"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "باقة النمو",
+        "price": "5,400",
+        "tag": "للأعمال التي تريد زيادة الظهور والتفاعل وزيارات العملاء.",
+        "groups": [
+          [
+            "إنتاج المحتوى",
+            [
+              "5 ريلز شهريًا (تصوير ومونتاج احترافي)",
+              "5 صور طعام أو بوستات جرافيك شهريًا",
+              "20 فريم ستوري شهريًا",
+              "جلسة تصوير في الموقع شهريًا (حتى 4 ساعات)"
+            ]
+          ],
+          [
+            "الإبداع والاستراتيجية",
+            [
+              "استراتيجية محتوى واتجاه إبداعي شهري",
+              "أفكار المحتوى وتخطيط الحملات",
+              "تحليل أساسي للمنافسين",
+              "كتابة الكابشن وبحث الهاشتاجات"
+            ]
+          ],
+          [
+            "إدارة السوشيال ميديا",
+            [
+              "إدارة النشر والجدولة",
+              "متابعة التعليقات والرسائل",
+              "متابعة الصفحة والتفاعل"
+            ]
+          ],
+          [
+            "التقارير",
+            [
+              "تحليل أداء شهري",
+              "اجتماع استراتيجي شهري واحد"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "الباقة المميزة",
+        "price": "7,200",
+        "tag": "للمطاعم والكافيهات الراسخة التي تريد حضورًا أقوى للعلامة وحملات إبداعية.",
+        "groups": [
+          [
+            "إنتاج محتوى احترافي",
+            [
+              "7 ريلز شهريًا (تصوير احترافي ومونتاج متقدم)",
+              "7 تصاميم مميزة أو بوستات صور شهريًا",
+              "30 فريم ستوري شهريًا",
+              "جلستا تصوير في الموقع شهريًا (حتى 3 ساعات لكل جلسة)"
+            ]
+          ],
+          [
+            "التوجيه الإبداعي والتسويق",
+            [
+              "استراتيجية تسويق شهرية متقدمة",
+              "توجيه إبداعي وتخطيط بصري",
+              "مفاهيم حملات شهرية",
+              "تحليل المنافسين والسوق",
+              "استراتيجية محتوى لزيادة الوعي بالعلامة"
+            ]
+          ],
+          [
+            "إدارة السوشيال ميديا",
+            [
+              "إدارة النشر والجدولة",
+              "متابعة التعليقات والرسائل",
+              "إدارة المجتمع"
+            ]
+          ],
+          [
+            "التقارير",
+            [
+              "تقرير أداء شهري مفصّل",
+              "اجتماع استراتيجي شهري واحد"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "navAbout": "About",
+    "navServices": "Services",
+    "navWork": "Work",
+    "navPackages": "Packages",
+    "navCta": "Contact us",
+    "eyebrow": "Visual production & cinematic photography",
+    "h1a": "We turn ideas ",
+    "h1b": "into visual stories.",
+    "heroBtn1": "View our work",
+    "heroBtn2": "Contact us",
+    "tagA": "Commercial | Brands | Fashion",
+    "tagB": "Dubai, UAE",
+    "aboutLabel": "About us",
+    "aboutTitle": "Visual stories that elevate brands.",
+    "aboutText": "SVP Studio is a visual production studio creating professional photography, films, and creative content. We turn ideas into powerful visual stories that capture attention and elevate brands.",
+    "whyLabel": "Why choose us",
+    "servicesLabel": "Services",
+    "servicesTitle": "Our services",
+    "servicesSub": "A full spectrum of visual production, tailored to bring your vision to life.",
+    "workLabel": "Work",
+    "workTitle": "Selected work",
+    "catAll": "All",
+    "catCafe": "Cafés & restaurants",
+    "catFashion": "Fashion",
+    "catExpo": "Exhibitions & events",
+    "videosLabel": "Video",
+    "photosLabel": "Photography",
+    "cap": {
+      "c1": "Pour-over coffee",
+      "c2": "Beans before the grind",
+      "b1": "Fashion session",
+      "b2": "Fashion editorial",
+      "f2": "Fashion portrait",
+      "e1": "Art exhibition coverage",
+      "e2": "Exhibition hall",
+      "e3": "Art exhibition coverage",
+      "e4": "Gallery booth",
+      "e5": "Portraits at the fair",
+      "vid1": "Fashion film",
+      "vid2": "Fashion film"
+    },
+    "approachLabel": "Workflow",
+    "approachTitle": "From brief to monthly report.",
+    "packagesLabel": "Packages",
+    "packagesTitle": "Clear packages, prices upfront.",
+    "tabMonthly": "Monthly",
+    "tabAnnual": "Annual for restaurants & cafés",
+    "introMonthly": "Social media management and content production for the UAE and GCC market. Prices in AED.",
+    "introAnnual": "12-month partnership for restaurants and cafés, with 10% off the monthly rate.",
+    "noteMonthly": "All packages are billed monthly. A minimum 3-month commitment is recommended. Advertising budget, models, influencers, locations and props are not included. Each design or video includes up to 2 rounds of revisions. All content is subject to client approval before publishing. Raw footage is not included unless agreed separately. VAT is added where applicable.",
+    "noteAnnual": "Contract duration is 12 consecutive months, invoiced and paid monthly in advance. Each package covers one location only. Ad spend, influencers, models, venues and props are excluded. Extra branches and extra deliverables are quoted separately. Each deliverable includes up to 2 rounds of revisions. Unused monthly deliverables do not roll over. VAT is added where applicable.",
+    "extrasLabel": "Additional services",
+    "extrasTitle": "Add what you need",
+    "contactTitle": "Let’s create something worth watching.",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "footer": "Visual Production · UAE",
+    "cta": "Request package",
+    "unit": "AED / month",
+    "fromMonthly": "Monthly package",
+    "fromAnnual": "Discounted monthly rate · 12 months",
+    "why": [
+      {
+        "title": "Creative Vision",
+        "text": "Unique storytelling and distinct visual style."
+      },
+      {
+        "title": "Professional Quality",
+        "text": "Cinematic look and industry-level detail."
+      },
+      {
+        "title": "Client-Focused",
+        "text": "Tailored solutions that fit your brand goals."
+      },
+      {
+        "title": "End-to-End Production",
+        "text": "From concept to final delivery."
+      }
+    ],
+    "services": [
+      {
+        "name": "Commercial Photography",
+        "desc": "Products, brands and spaces, shot with a cinematic eye."
+      },
+      {
+        "name": "Commercial Videography",
+        "desc": "Ads and brand films, including cafés and restaurants."
+      },
+      {
+        "name": "Social Media Content",
+        "desc": "Short, scroll-stopping content for your accounts."
+      },
+      {
+        "name": "Events & Weddings",
+        "desc": "Coverage that keeps the moment as it felt."
+      },
+      {
+        "name": "Fashion & Editorial",
+        "desc": "Shoots and shows with an editorial look."
+      },
+      {
+        "name": "Short Films & Production",
+        "desc": "From concept to final cut."
+      }
+    ],
+    "steps": [
+      {
+        "n": "01",
+        "label": "Client Brief",
+        "text": "Understand the business, target audience, goals and competitors."
+      },
+      {
+        "n": "02",
+        "label": "Monthly Strategy",
+        "text": "Plan content ideas, formats and creative direction."
+      },
+      {
+        "n": "03",
+        "label": "Content Production",
+        "text": "Schedule the shoot and produce the agreed photo and video content."
+      },
+      {
+        "n": "04",
+        "label": "Editing & Approval",
+        "text": "Edit, design and submit content for client approval."
+      },
+      {
+        "n": "05",
+        "label": "Publishing",
+        "text": "Publish scheduled content and monitor engagement."
+      },
+      {
+        "n": "06",
+        "label": "Monthly Reporting",
+        "text": "Review performance and prepare the next month’s direction."
+      }
+    ],
+    "extras": [
+      {
+        "name": "Additional Reel",
+        "price": "450 AED"
+      },
+      {
+        "name": "Additional Graphic Design",
+        "price": "200 AED"
+      },
+      {
+        "name": "Extra Shooting Session (up to 3 hours)",
+        "price": "1,200 AED"
+      },
+      {
+        "name": "Product Photography Session",
+        "price": "From 800 AED"
+      },
+      {
+        "name": "Creative Advertising Concept",
+        "price": "From 1,000 AED"
+      },
+      {
+        "name": "Paid Ads Management",
+        "price": "From 1,000 AED"
+      },
+      {
+        "name": "Additional Shooting Hours",
+        "price": "300 AED / hour"
+      }
+    ],
+    "monthly": [
+      {
+        "name": "Basic",
+        "price": "4,000",
+        "tag": "For startups and small businesses looking to establish a professional online presence.",
+        "groups": [
+          [
+            "Content production",
+            [
+              "3 Reels per month (filming + professional editing)",
+              "3 Graphic Designs per month",
+              "12 Story Frames per month",
+              "1 Shooting Session per month (up to 2 hours)"
+            ]
+          ],
+          [
+            "Content management",
+            [
+              "Monthly content calendar and content ideas",
+              "Caption writing and hashtag research",
+              "Publishing & scheduling",
+              "Basic page monitoring"
+            ]
+          ],
+          [
+            "Reporting",
+            [
+              "Monthly performance report"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Growth",
+        "price": "6,000",
+        "tag": "For businesses aiming to increase engagement, visibility and customer reach.",
+        "groups": [
+          [
+            "Content production",
+            [
+              "5 Reels per month (filming + professional editing)",
+              "5 Graphic Designs per month",
+              "20 Story Frames per month",
+              "1 Professional Shooting Session per month (up to 4 hours)"
+            ]
+          ],
+          [
+            "Creative & marketing strategy",
+            [
+              "Monthly content strategy and creative direction",
+              "Content ideas & campaign planning",
+              "Competitor analysis",
+              "Caption writing and hashtag research"
+            ]
+          ],
+          [
+            "Social media management & reporting",
+            [
+              "Publishing & scheduling management",
+              "Comments & messages monitoring",
+              "Page follow-up & engagement",
+              "Monthly performance analysis and one strategy meeting"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Premium",
+        "price": "8,000",
+        "tag": "For established businesses looking to strengthen their brand identity and market position.",
+        "groups": [
+          [
+            "Professional content production",
+            [
+              "7 Reels per month (professional filming + advanced editing)",
+              "7 Premium Graphic Designs per month",
+              "30 Story Frames per month",
+              "2 Professional Shooting Sessions per month (up to 3 hours each)"
+            ]
+          ],
+          [
+            "Creative direction & marketing",
+            [
+              "Advanced monthly marketing strategy",
+              "Creative direction & visual planning",
+              "Monthly campaign concepts",
+              "Competitor & market analysis",
+              "Brand awareness content strategy and content optimization"
+            ]
+          ],
+          [
+            "Social media management",
+            [
+              "Full publishing & scheduling management",
+              "Comments & messages monitoring",
+              "Community management and page growth monitoring"
+            ]
+          ],
+          [
+            "Reporting & consultation",
+            [
+              "Detailed monthly performance report",
+              "One monthly strategy meeting"
+            ]
+          ]
+        ]
+      }
+    ],
+    "annual": [
+      {
+        "name": "Basic",
+        "price": "3,600",
+        "tag": "For cafés and restaurants that need consistent, professional social media content.",
+        "groups": [
+          [
+            "Content production",
+            [
+              "3 Reels per month (filming + professional editing)",
+              "3 Food Photography or Graphic Posts per month",
+              "12 Story Frames per month",
+              "1 on-site shooting session per month (up to 2 hours)"
+            ]
+          ],
+          [
+            "Content management",
+            [
+              "Monthly content calendar and content ideas",
+              "Caption writing and hashtag research",
+              "Publishing and scheduling",
+              "Basic page monitoring"
+            ]
+          ],
+          [
+            "Reporting",
+            [
+              "One monthly performance report"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Growth",
+        "price": "5,400",
+        "tag": "For businesses aiming to increase visibility, engagement and customer visits.",
+        "groups": [
+          [
+            "Content production",
+            [
+              "5 Reels per month (filming + professional editing)",
+              "5 Food Photography or Graphic Posts per month",
+              "20 Story Frames per month",
+              "1 on-site shooting session per month (up to 4 hours)"
+            ]
+          ],
+          [
+            "Creative & marketing strategy",
+            [
+              "Monthly content strategy and creative direction",
+              "Content ideas and campaign planning",
+              "Basic competitor analysis",
+              "Caption writing and hashtag research"
+            ]
+          ],
+          [
+            "Social media management",
+            [
+              "Publishing and scheduling management",
+              "Comments and messages monitoring",
+              "Page follow-up and engagement"
+            ]
+          ],
+          [
+            "Reporting",
+            [
+              "Monthly performance analysis",
+              "One monthly strategy meeting"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Premium",
+        "price": "7,200",
+        "tag": "For established restaurants and cafés seeking stronger brand presence and creative campaigns.",
+        "groups": [
+          [
+            "Professional content production",
+            [
+              "7 Reels per month (professional filming + advanced editing)",
+              "7 Premium Designs or Photo Posts per month",
+              "30 Story Frames per month",
+              "2 on-site shooting sessions per month (up to 3 hours each)"
+            ]
+          ],
+          [
+            "Creative direction & marketing",
+            [
+              "Advanced monthly marketing strategy",
+              "Creative direction and visual planning",
+              "Monthly campaign concepts",
+              "Competitor and market analysis",
+              "Brand awareness content strategy"
+            ]
+          ],
+          [
+            "Social media management",
+            [
+              "Publishing and scheduling management",
+              "Comments and messages monitoring",
+              "Community management"
+            ]
+          ],
+          [
+            "Reporting",
+            [
+              "Detailed monthly performance report",
+              "One monthly strategy meeting"
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}
